@@ -5,7 +5,7 @@ Organized collection of my SQL studies, exercises, and notes as I build my skill
 Welcome to my SQL Study Repository! This is a collection of my SQL learning resources, exercises, and projects as I strive to become a Data Engineer.
 
 ## Table of Contents
-- [Beginner/Zero to Hero](#getting-started)
+- [Beginner/Zero to Hero(BZH)](#getting-started)
 - [Exercises](#exercises)
 - [Projects](#projects)
 - [Notes](#notes)
